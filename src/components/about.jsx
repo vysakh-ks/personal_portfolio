@@ -1,7 +1,17 @@
 import { motion } from "framer-motion";
 import { FaLaptopCode, FaCode, FaMapMarkerAlt, FaBriefcase } from "react-icons/fa";
 import Button from "./button";
+import resume from "../assets/vysakh-resume-2026 .pdf";
 
+const downloadResume = () => {
+    console.log("Downloading resume...");
+    const link = document.createElement("a");
+    link.href = resume;
+    link.download = "vysakh-resume-2026.pdf";
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
 export default function About() {
   const cards = [
     {
@@ -94,7 +104,7 @@ export default function About() {
               and building applications that deliver real-world value.
             </p>
 
-            <Button>
+            <Button onClick={downloadResume}>
               Download Resume
             </Button>
 

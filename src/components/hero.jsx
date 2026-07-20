@@ -67,10 +67,6 @@ export default function Hero() {
               <a href="#projects" className="bg-violet-600 hover:bg-violet-700 px-6 py-3 rounded-full text-white font-semibold">
                 View Projects
               </a>
-
-              <Button onClick={downloadResume} className="border border-violet-500 bg-transparent hover:bg-violet-500/10">
-                Download Resume
-              </Button>
             </div>
 
             <div className="mt-10 flex items-center gap-6 text-2xl text-gray-300">
